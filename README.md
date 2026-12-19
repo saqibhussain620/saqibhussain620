@@ -1,5 +1,9 @@
 # 💫 About Me:
-💻 Computer Science student with a strong technical foundation<br>🤖 Passionate about Machine Learning & Artificial Intelligence<br>📊 Skilled in Data Science, data analysis, and visualization<br>🧠 Interested in building smart, data-driven solutions<br>🔍 Curious mindset with strong problem-solving abilities<br>📚 Continuously learning new tools, technologies, and frameworks<br>🛠️ Familiar with Python, libraries, and real-world projects<br>🚀 Aspiring data scientist aiming to make an impact through technology.<br>
+About Me
+
+Computer Science professional focused on AI Engineering, Agentic AI, and Large Language Models (LLMs). Hands-on experience with Python, Machine Learning, Deep Learning, NLP, and LLM integration. Interested in building intelligent AI agents, RAG systems, and automated workflows using modern AI frameworks and APIs.
+
+Technical Focus: AI Engineering · Agentic AI · LLMs · AI Agents · RAG · Python · LangChain · Machine Learning · Deep Learning · API Integration · AI Automation.
 
 
 ## 🌐 Socials:
