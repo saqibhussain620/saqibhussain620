@@ -1,7 +1,7 @@
 # 💫 About Me:
 About Me
 
-Computer Science professional focused on AI Engineering, Agentic AI, and Large Language Models (LLMs). Hands-on experience with Python, Machine Learning, Deep Learning, NLP, and LLM integration. Interested in building intelligent AI agents, RAG systems, and automated workflows using modern AI frameworks and APIs.
+Computer Science student professional focused on AI Engineering, Agentic AI, and Large Language Models (LLMs). Hands-on experience with Python, Machine Learning, Deep Learning, NLP, and LLM integration. Interested in building intelligent AI agents, RAG systems, and automated workflows using modern AI frameworks and APIs.
 
 Technical Focus: AI Engineering · Agentic AI · LLMs · AI Agents · RAG · Python · LangChain · Machine Learning · Deep Learning · API Integration · AI Automation.
 
